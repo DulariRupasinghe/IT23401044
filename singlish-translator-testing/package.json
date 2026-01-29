@@ -1,0 +1,26 @@
+{
+  "name": "singlish-translator-testing",
+  "version": "1.0.0",
+  "description": "Automated testing suite for Singlish to Sinhala translator",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:report": "npx playwright show-report",
+    "test:debug": "npx playwright test --debug"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "singlish",
+    "sinhala",
+    "translator",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}

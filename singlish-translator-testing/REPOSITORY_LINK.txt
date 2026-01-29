@@ -1,0 +1,51 @@
+GitHub Repository Link
+=======================
+
+After you create your GitHub repository and push these files, add your repository URL below:
+
+Repository URL: [YOUR_GITHUB_REPOSITORY_URL_HERE]
+
+Example: https://github.com/yourusername/singlish-translator-testing
+
+
+Instructions for Creating and Pushing to GitHub:
+-------------------------------------------------
+
+1. Create a new repository on GitHub:
+   - Go to https://github.com/new
+   - Repository name: singlish-translator-testing
+   - Description: Automated testing suite for Singlish to Sinhala translator
+   - Make it PUBLIC (important for marking)
+   - Do NOT initialize with README (we already have one)
+
+2. Initialize Git in your project folder:
+   cd singlish-translator-testing
+   git init
+
+3. Add all files:
+   git add .
+
+4. Commit the files:
+   git commit -m "Initial commit: Automated test suite with 35 test cases"
+
+5. Link to your GitHub repository:
+   git remote add origin [YOUR_REPOSITORY_URL]
+
+6. Push to GitHub:
+   git branch -M main
+   git push -u origin main
+
+7. Verify your repository is PUBLIC:
+   - Go to your repository settings
+   - Scroll to "Danger Zone"
+   - Ensure visibility is set to "Public"
+
+8. Copy your repository URL and paste it in this file above.
+
+
+Important Notes:
+---------------
+- Ensure repository is PUBLIC for marking access
+- The repository should contain all project files
+- Test the clone command to verify accessibility:
+  git clone [YOUR_REPOSITORY_URL]
